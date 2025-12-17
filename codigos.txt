@@ -1,0 +1,13 @@
+virtualenv venv
+venv/Scripts/Activate
+pip install django
+pip freeze
+pip freeze > requirements.txt
+django-admin help
+django-admin help
+django-admin startproject setup .
+python manage.py runserver
+venv\Scripts\python.exe -m pip install python-dotenv
+pip freeze > requirements.txt
+
+git init
